@@ -3,30 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Professional portfolio of a web developer specializing in modern, responsive websites and web applications built with HTML, CSS, and JavaScript.">
-    <meta name="keywords" content="web developer, frontend developer, portfolio, HTML, CSS, JavaScript, responsive design">
+    <!-- MANDATORY: Declare support for both light and dark themes (Modern Web Guidance) -->
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Professional portfolio of a modern web developer specializing in fast, responsive, and accessible web experiences.">
+    <meta name="keywords" content="web developer, frontend developer, portfolio, HTML, CSS, JavaScript, responsive design, accessibility">
     <meta name="author" content="Your Name">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Your Name — Web Developer Portfolio">
-    <meta property="og:description" content="Professional portfolio showcasing web development projects, skills, and services.">
+    <meta property="og:title" content="Your Name — Web Developer &amp; Frontend Engineer">
+    <meta property="og:description" content="Explore selected projects, interactive experiments, and modern web applications.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/images/og-image.png">
+    <meta property="og:image" content="assets/images/og-image.svg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Your Name — Web Developer Portfolio">
-    <meta name="twitter:description" content="Professional portfolio showcasing web development projects, skills, and services.">
+    <meta name="twitter:description" content="Explore selected projects, interactive experiments, and modern web applications.">
+    <meta name="twitter:image" content="assets/images/og-image.svg">
 
     <title>Your Name — Web Developer Portfolio</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⟨/⟩</text></svg>">
 
-    <!-- Fonts -->
+    <!-- Fonts: Plus Jakarta Sans for crisp modern typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/style.css">
@@ -52,7 +55,8 @@
             </ul>
 
             <div class="nav-right">
-                <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode">☾</button>
+                <!-- Color Theme Switcher -->
+                <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme" title="Switch theme"></button>
                 <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
                     <span></span>
                     <span></span>
@@ -76,38 +80,45 @@
     <section id="hero" class="hero">
         <div class="container">
             <div class="hero-profile animate-on-scroll animate-scale">
-                <img src="assets/images/profile.jpg" alt="Profile photo of Your Name" onerror="this.parentElement.style.background='linear-gradient(135deg, var(--primary), var(--secondary))'; this.style.display='none'">
+                <img src="assets/images/profile.svg" alt="Profile avatar of Your Name">
             </div>
 
             <div class="hero-content">
+                <div class="availability-pill animate-on-scroll animate-fade-up">
+                    <span class="pulse-dot"></span>
+                    Available for freelance &amp; full-time
+                </div>
                 <p class="hero-greeting animate-on-scroll animate-fade-up">Hello, I'm</p>
                 <h1 class="hero-name animate-on-scroll animate-fade-up">Your Name</h1>
 
                 <div class="hero-title-wrapper">
-                    <div id="hero-title" class="hero-title typing-cursor">Web Developer</div>
+                    <div id="hero-title" class="hero-title typing-cursor">Web Developer &amp; Engineer</div>
                 </div>
 
                 <p class="hero-description animate-on-scroll animate-fade-up">
-                    I craft clean, responsive websites and engaging web experiences. Passionate about building things that look great and work even better.
+                    I craft clean, fast, responsive websites and interactive web applications. Passionate about building experiences that look great and feel extraordinary.
                 </p>
 
                 <div class="hero-cta animate-on-scroll animate-fade-up">
-                    <a href="#work" class="btn btn-primary btn-lg">View My Work</a>
+                    <a href="#work" class="btn btn-primary btn-lg">View My Work ↗</a>
                     <a href="#contact" class="btn btn-outline btn-lg">Contact Me</a>
+                    <button type="button" class="btn btn-ghost copy-email-btn" data-email="your@email.com" title="Copy email address">
+                        <span>📋 Copy Email</span>
+                    </button>
                 </div>
 
                 <div class="stats animate-on-scroll animate-fade-up">
                     <div class="stat-item">
-                        <div class="stat-number" data-count="10" data-suffix="+">0</div>
-                        <div class="stat-label">Projects</div>
+                        <div class="stat-number" data-count="12" data-suffix="+">0</div>
+                        <div class="stat-label">Projects Built</div>
                     </div>
                     <div class="stat-item">
-                        <div class="stat-number" data-count="5" data-suffix="+">0</div>
-                        <div class="stat-label">Technologies</div>
+                        <div class="stat-number" data-count="8" data-suffix="+">0</div>
+                        <div class="stat-label">Core Tech Stack</div>
                     </div>
                     <div class="stat-item">
                         <div class="stat-number" data-count="3" data-suffix="+">0</div>
-                        <div class="stat-label">Years</div>
+                        <div class="stat-label">Years of Craft</div>
                     </div>
                 </div>
             </div>
@@ -130,7 +141,7 @@
             <div class="about-grid">
                 <div class="about-image-wrapper animate-on-scroll animate-slide-left">
                     <div class="about-image">
-                        <img src="assets/images/about.jpg" alt="Your Name working at desk" onerror="this.style.display='none'">
+                        <img src="assets/images/about.svg" alt="Developer working at desk setup">
                     </div>
                 </div>
 
@@ -390,22 +401,25 @@
                             <div class="contact-item-icon">✉</div>
                             <div>
                                 <div class="contact-item-label">Email</div>
-                                <div class="contact-item-value">your@email.com</div>
+                                <div class="contact-item-value" style="display:flex;align-items:center;gap:8px">
+                                    <span>your@email.com</span>
+                                    <button type="button" class="btn btn-ghost copy-email-btn" data-email="your@email.com" style="padding:2px 8px;font-size:11px" title="Copy email">Copy</button>
+                                </div>
                             </div>
                         </div>
                         <div class="contact-item">
                             <div class="contact-item-icon">📍</div>
                             <div>
                                 <div class="contact-item-label">Location</div>
-                                <div class="contact-item-value">Your City, Country</div>
+                                <div class="contact-item-value">Remote / Worldwide</div>
                             </div>
                         </div>
                     </div>
 
                     <div class="social-links">
-                        <a href="#" class="social-link" aria-label="GitHub profile" target="_blank" rel="noopener">⟨/⟩</a>
-                        <a href="#" class="social-link" aria-label="LinkedIn profile" target="_blank" rel="noopener">in</a>
-                        <a href="#" class="social-link" aria-label="Twitter profile" target="_blank" rel="noopener">𝕏</a>
+                        <a href="https://github.com" class="social-link" aria-label="GitHub profile" target="_blank" rel="noopener">⟨/⟩</a>
+                        <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn profile" target="_blank" rel="noopener">in</a>
+                        <a href="https://x.com" class="social-link" aria-label="Twitter profile" target="_blank" rel="noopener">𝕏</a>
                     </div>
                 </div>
 
@@ -430,7 +444,7 @@
                         <textarea id="message" class="form-textarea" placeholder="Tell me about your project..." required></textarea>
                         <span class="form-error" aria-live="polite"></span>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    <button type="submit" class="btn btn-primary btn-lg">Send Message ✈</button>
                     <div class="form-status" aria-live="polite"></div>
                 </form>
             </div>
@@ -443,7 +457,7 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <a href="#hero" class="nav-logo" aria-label="Home">⟨<span>/</span>⟩</a>
-                    <p>Crafting clean, responsive websites with modern web technologies. Always learning, always building.</p>
+                    <p>Crafting fast, accessible, responsive websites with modern web standards and acoustic delight. Always learning, always building.</p>
                 </div>
                 <div class="footer-links">
                     <h4>Quick Links</h4>
@@ -458,24 +472,26 @@
                 <div class="footer-links">
                     <h4>Connect</h4>
                     <div class="footer-social">
-                        <a href="#" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">⟨/⟩</a>
-                        <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
-                        <a href="#" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">𝕏</a>
+                        <a href="https://github.com" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">⟨/⟩</a>
+                        <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+                        <a href="https://x.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">𝕏</a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> Your Name. All rights reserved.</p>
+                <p>&copy; <span id="current-year"></span> Your Name. Built with modern web standards &amp; accessible design.</p>
             </div>
         </div>
     </footer>
 
-    <!-- ============ MODAL ============ -->
-    <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Project details">
-        <div class="modal">
-            <!-- Rendered dynamically -->
-        </div>
-    </div>
+    <!-- ============ NATIVE MODAL DIALOGS (Modern Web Guidance) ============ -->
+    <dialog id="project-modal" class="project-modal" closedby="any" aria-labelledby="modal-title">
+        <!-- Rendered dynamically by DialogManager -->
+    </dialog>
+
+    <dialog id="experiment-modal" class="experiment-modal" closedby="any" aria-label="Interactive experiment sandbox">
+        <!-- Rendered dynamically by DialogManager & PlaygroundEngine -->
+    </dialog>
 
     <!-- ============ SCRIPTS ============ -->
     <script src="js/projects.js"></script>
@@ -483,21 +499,21 @@
     <script src="js/animations.js"></script>
     <script src="js/main.js"></script>
 
-    <!-- Skills Data (inline for simplicity — can be moved to a separate file) -->
+    <!-- Skills Data & Filter Handler -->
     <script>
         const skills = [
-            { name: "HTML", category: "frontend", level: 95, icon: "◇" },
-            { name: "CSS", category: "frontend", level: 90, icon: "◆" },
-            { name: "JavaScript", category: "frontend", level: 85, icon: "JS" },
-            { name: "Git", category: "tools", level: 80, icon: "⎇" },
-            { name: "VS Code", category: "tools", level: 90, icon: "⟨⟩" },
-            { name: "Figma", category: "design", level: 70, icon: "◈" },
-            { name: "Responsive Design", category: "frontend", level: 92, icon: "📱" },
-            { name: "Accessibility", category: "other", level: 80, icon: "♿" },
-            { name: "Performance", category: "other", level: 85, icon: "⚡" },
-            { name: "SEO Basics", category: "other", level: 75, icon: "🔍" },
-            { name: "UI/UX Principles", category: "design", level: 78, icon: "🎨" },
-            { name: "Problem Solving", category: "other", level: 88, icon: "🧠" }
+            { name: "HTML5 / Semantic APIs", category: "frontend", level: 98, icon: "⟨⟩" },
+            { name: "Modern CSS / Tokens", category: "frontend", level: 94, icon: "✦" },
+            { name: "JavaScript (ESNext)", category: "frontend", level: 92, icon: "JS" },
+            { name: "TypeScript", category: "frontend", level: 88, icon: "TS" },
+            { name: "React / Component Arch", category: "frontend", level: 90, icon: "⚛" },
+            { name: "REST & GraphQL APIs", category: "frontend", level: 88, icon: "⚡" },
+            { name: "HTML5 Canvas", category: "frontend", level: 86, icon: "▦" },
+            { name: "Git / CI/CD", category: "tools", level: 88, icon: "⎇" },
+            { name: "Accessibility (WCAG)", category: "other", level: 92, icon: "♿" },
+            { name: "Web Performance (CWV)", category: "other", level: 94, icon: "⚡" },
+            { name: "Figma UI / Design Tokens", category: "design", level: 84, icon: "◈" },
+            { name: "Responsive & Container Queries", category: "frontend", level: 96, icon: "📱" }
         ];
 
         function renderSkills(filter = 'all') {

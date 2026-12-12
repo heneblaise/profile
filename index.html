@@ -3,28 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- MANDATORY: Declare support for both light and dark themes (Modern Web Guidance) -->
+    <meta name="author" content="HB">
     <meta name="color-scheme" content="light dark">
-    <meta name="description" content="Professional portfolio of a modern web developer specializing in fast, responsive, and accessible web experiences.">
-    <meta name="keywords" content="web developer, frontend developer, portfolio, HTML, CSS, JavaScript, responsive design, accessibility">
-    <meta name="author" content="Your Name">
+    <meta name="description" content="Explore HB’s full-stack development portfolio, including a résumé builder, a timed quiz and a fact explorer, then try six interactive browser experiments.">
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Your Name — Web Developer &amp; Frontend Engineer">
-    <meta property="og:description" content="Explore selected projects, interactive experiments, and modern web applications.">
+    <meta property="og:title" content="HB | Full-Stack Developer">
+    <meta property="og:description" content="Explore HB’s web projects and try six interactive browser experiments.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/images/og-image.svg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Your Name — Web Developer Portfolio">
-    <meta name="twitter:description" content="Explore selected projects, interactive experiments, and modern web applications.">
+    <meta name="twitter:title" content="HB | Full-Stack Developer">
+    <meta name="twitter:description" content="Explore HB’s web projects and try six interactive browser experiments.">
     <meta name="twitter:image" content="assets/images/og-image.svg">
 
-    <title>Your Name — Web Developer Portfolio</title>
+    <title>HB | Full-Stack Developer</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⟨/⟩</text></svg>">
+    <link rel="icon" href="assets/images/hb.svg" type="image/svg+xml">
 
     <!-- Fonts: Plus Jakarta Sans for crisp modern typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,23 +33,26 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/portfolio.css">
+    <noscript><style>.animate-on-scroll{opacity:1;transform:none}#contact-form{display:none}</style></noscript>
 </head>
 <body>
+    <a href="#main" class="skip">Skip to content</a>
 
     <!-- ============ NAVIGATION ============ -->
     <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="container">
-            <a href="#hero" class="nav-logo" aria-label="Home">
-                ⟨<span>/</span>⟩
+            <a href="#hero" class="nav-logo" aria-label="HB home">
+                HB<span>.</span>
             </a>
 
-            <ul class="nav-links" role="menubar">
-                <li role="none"><a href="#hero" role="menuitem">Home</a></li>
-                <li role="none"><a href="#about" role="menuitem">About</a></li>
-                <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
-                <li role="none"><a href="#work" role="menuitem">Work</a></li>
-                <li role="none"><a href="#services" role="menuitem">Services</a></li>
-                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#playground">Playground</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
             <div class="nav-right">
@@ -67,75 +68,88 @@
     </nav>
 
     <!-- Mobile Menu Overlay -->
-    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <div id="mobile-menu" class="mobile-menu" inert aria-label="Navigation menu">
         <a href="#hero">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
         <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#playground">Playground</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
     </div>
 
-    <!-- ============ HERO SECTION ============ -->
+
+    <main id="main">
     <section id="hero" class="hero">
         <div class="container">
-            <div class="hero-profile animate-on-scroll animate-scale">
-                <img src="assets/images/profile.svg" alt="Profile avatar of Your Name">
-            </div>
-
             <div class="hero-content">
-                <div class="availability-pill animate-on-scroll animate-fade-up">
-                    <span class="pulse-dot"></span>
-                    Available for freelance &amp; full-time
+                <p class="availability-pill"><span class="pulse-dot"></span>Available for freelance &amp; full-time work</p>
+                <h1 class="hero-name">Hi, I’m <span class="accent">HB.</span><br>Full-stack developer<span class="accent">.</span></h1>
+                <p class="hero-description">I build websites and web apps, from the screens people use to the APIs and databases behind them.</p>
+                <div class="hero-cta">
+                    <a href="#work" class="btn btn-primary btn-lg">View my work ↓</a>
+                    <a href="#contact" class="btn btn-outline btn-lg" id="secondary">Get in touch</a>
                 </div>
-                <p class="hero-greeting animate-on-scroll animate-fade-up">Hello, I'm</p>
-                <h1 class="hero-name animate-on-scroll animate-fade-up">Your Name</h1>
-
-                <div class="hero-title-wrapper">
-                    <div id="hero-title" class="hero-title typing-cursor">Web Developer &amp; Engineer</div>
-                </div>
-
-                <p class="hero-description animate-on-scroll animate-fade-up">
-                    I craft clean, fast, responsive websites and interactive web applications. Passionate about building experiences that look great and feel extraordinary.
-                </p>
-
-                <div class="hero-cta animate-on-scroll animate-fade-up">
-                    <a href="#work" class="btn btn-primary btn-lg">View My Work ↗</a>
-                    <a href="#contact" class="btn btn-outline btn-lg">Contact Me</a>
-                    <button type="button" class="btn btn-ghost copy-email-btn" data-email="your@email.com" title="Copy email address">
-                        <span>📋 Copy Email</span>
-                    </button>
-                </div>
-
-                <div class="stats animate-on-scroll animate-fade-up">
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="12" data-suffix="+">0</div>
-                        <div class="stat-label">Projects Built</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="8" data-suffix="+">0</div>
-                        <div class="stat-label">Core Tech Stack</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number" data-count="3" data-suffix="+">0</div>
-                        <div class="stat-label">Years of Craft</div>
-                    </div>
-                </div>
+                <div class="profile-links" hidden></div>
             </div>
-        </div>
-
-        <div class="hero-scroll" aria-hidden="true">
-            <span>Scroll Down</span>
-            <span>↓</span>
+            <div class="hero-profile"><img src="assets/images/profile.svg" alt="" width="400" height="400"></div>
         </div>
     </section>
+    <!-- ============ FEATURED WORK ============ -->
+    <section id="work" class="section featured-projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-fade-up">
+                <span class="section-label">Featured Work</span>
+                <h2 class="section-title">Selected Projects</h2>
+                <p class="section-subtitle">Open a project to see the problem, design decisions and implementation.</p>
+            </div>
 
+            <div class="projects-grid" id="featured-projects-grid">
+                <!-- Rendered by ProjectsEngine -->
+            </div>
+        </div>
+    </section>
+    <section class="section" id="sites" hidden>
+        <div class="container">
+            <h2 class="section-title">Websites I’ve worked on</h2>
+            <div class="skills-grid" id="site-list"></div>
+        </div>
+    </section>
+    <details class="archive"><summary>Browse all projects</summary>
+    <!-- ============ PROJECT EXPLORER ============ -->
+    <section class="project-explorer">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-fade-up">
+                <span class="section-label">Explore</span>
+                <h2 class="section-title">All Projects</h2>
+            </div>
+
+            <div class="explorer-filters animate-on-scroll animate-fade-up" role="group" aria-label="Project categories">
+                <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-btn" data-filter="website" aria-pressed="false">Websites</button>
+                <button class="filter-btn" data-filter="web-app" aria-pressed="false">Web Apps</button>
+                <button class="filter-btn" data-filter="game" aria-pressed="false">Games</button>
+                <button class="filter-btn" data-filter="tool" aria-pressed="false">Tools</button>
+            </div>
+
+            <div class="search-wrapper animate-on-scroll animate-fade-up">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input type="text" id="project-search" class="search-input" placeholder="Search by title or technology" aria-label="Search projects">
+            </div>
+
+            <p class="projects-count" id="projects-count" aria-live="polite"></p>
+
+            <div class="projects-grid" id="explorer-grid">
+                <!-- Rendered by ProjectExplorer -->
+            </div>
+        </div>
+    </section>
+    </details>
     <!-- ============ ABOUT SECTION ============ -->
     <section id="about" class="section about">
         <div class="container">
             <div class="section-header animate-on-scroll animate-fade-up">
                 <span class="section-label">About Me</span>
-                <h2 class="section-title">A Little Bit About Myself</h2>
+                <h2 class="section-title">About me</h2>
             </div>
 
             <div class="about-grid">
@@ -147,10 +161,10 @@
 
                 <div class="about-info">
                     <p class="animate-on-scroll animate-fade-up">
-                        I'm a passionate web developer focused on creating clean, efficient, and user-friendly websites. I enjoy the process of turning ideas into functional, visually appealing digital experiences.
+                        My interest in web development started with a question about how websites work. These days I’m especially interested in the small interactions that help people finish a task.
                     </p>
                     <p class="animate-on-scroll animate-fade-up">
-                        My journey in web development started with curiosity about how websites work, and it has grown into a dedicated career. I believe in writing code that is not only functional but also maintainable and accessible.
+                        In CV Designer, that means seeing the page change as you type. In Brainly, it means understanding why an answer was wrong while the question is still fresh.
                     </p>
 
                     <div class="about-highlights">
@@ -193,70 +207,18 @@
         <div class="container">
             <div class="section-header animate-on-scroll animate-fade-up">
                 <span class="section-label">Skills</span>
-                <h2 class="section-title">Technologies I Work With</h2>
-                <p class="section-subtitle">A curated set of tools and technologies I use to bring ideas to life.</p>
+                <h2 class="section-title">My toolkit</h2>
             </div>
 
-            <div class="skills-filters animate-on-scroll animate-fade-up" role="tablist" aria-label="Skill categories">
-                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-                <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
-                <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools</button>
-                <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
-                <button class="filter-btn" data-filter="other" role="tab" aria-selected="false">Other</button>
-            </div>
-
-            <div class="skills-grid" id="skills-grid">
-                <!-- Skills are rendered via JS below -->
+            <div class="skills-grid">
+                <article><h3>Frontend</h3><p>Semantic HTML, CSS Grid, JavaScript, TypeScript, React</p></article>
+                <article><h3>Backend &amp; tools</h3><p>REST APIs, GraphQL, databases, Git, CI/CD</p></article>
+                <article><h3>Design &amp; testing</h3><p>Figma, design tokens, accessibility, Core Web Vitals</p></article>
             </div>
         </div>
     </section>
-
-    <!-- ============ FEATURED WORK ============ -->
-    <section id="work" class="section featured-projects">
-        <div class="container">
-            <div class="section-header animate-on-scroll animate-fade-up">
-                <span class="section-label">Featured Work</span>
-                <h2 class="section-title">Selected Projects</h2>
-                <p class="section-subtitle">A collection of projects I've built, from web applications to creative experiments.</p>
-            </div>
-
-            <div class="projects-grid" id="featured-projects-grid">
-                <!-- Rendered by ProjectsEngine -->
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ PROJECT EXPLORER ============ -->
-    <section class="project-explorer">
-        <div class="container">
-            <div class="section-header animate-on-scroll animate-fade-up">
-                <span class="section-label">Explore</span>
-                <h2 class="section-title">All Projects</h2>
-            </div>
-
-            <div class="explorer-filters animate-on-scroll animate-fade-up" role="tablist" aria-label="Project categories">
-                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
-                <button class="filter-btn" data-filter="website" role="tab" aria-selected="false">Websites</button>
-                <button class="filter-btn" data-filter="web-app" role="tab" aria-selected="false">Web Apps</button>
-                <button class="filter-btn" data-filter="game" role="tab" aria-selected="false">Games</button>
-                <button class="filter-btn" data-filter="tool" role="tab" aria-selected="false">Tools</button>
-            </div>
-
-            <div class="search-wrapper animate-on-scroll animate-fade-up">
-                <span class="search-icon" aria-hidden="true">🔍</span>
-                <input type="text" id="project-search" class="search-input" placeholder="Search projects by name, description, or technology..." aria-label="Search projects">
-            </div>
-
-            <p class="projects-count" id="projects-count" aria-live="polite"></p>
-
-            <div class="projects-grid" id="explorer-grid">
-                <!-- Rendered by ProjectExplorer -->
-            </div>
-        </div>
-    </section>
-
     <!-- ============ EXPERIMENTS ============ -->
-    <section class="section">
+    <section id="playground" class="section">
         <div class="container">
             <div class="section-header animate-on-scroll animate-fade-up">
                 <span class="section-label">Playground</span>
@@ -266,20 +228,6 @@
 
             <div class="experiments-grid" id="experiments-grid">
                 <!-- Rendered by ExperimentsRenderer -->
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ CURRENTLY BUILDING ============ -->
-    <section class="section currently-building">
-        <div class="container">
-            <div class="section-header animate-on-scroll animate-fade-up">
-                <span class="section-label">WIP</span>
-                <h2 class="section-title">Currently Building</h2>
-            </div>
-
-            <div id="currently-building">
-                <!-- Rendered by CurrentlyBuildingRenderer -->
             </div>
         </div>
     </section>
@@ -301,8 +249,8 @@
                 </div>
                 <div class="service-card animate-on-scroll animate-fade-up">
                     <div class="service-icon">⚡</div>
-                    <h3 class="service-title">Frontend Development</h3>
-                    <p class="service-description">Interactive user interfaces with smooth animations, dynamic content, and modern design patterns.</p>
+                    <h3 class="service-title">Full-stack Development</h3>
+                    <p class="service-description">I connect web interfaces to APIs and databases so your application can store, retrieve and update data.</p>
                 </div>
                 <div class="service-card animate-on-scroll animate-fade-up">
                     <div class="service-icon">🎨</div>
@@ -328,6 +276,7 @@
         </div>
     </section>
 
+    <details class="archive"><summary>How I work</summary>
     <!-- ============ WORK PROCESS ============ -->
     <section class="section" style="background: var(--bg-secondary)">
         <div class="container">
@@ -367,119 +316,70 @@
         </div>
     </section>
 
-    <!-- ============ RESUME ============ -->
-    <section class="section resume-section">
-        <div class="container">
-            <div class="resume-content animate-on-scroll animate-fade-up">
-                <div class="resume-icon">📄</div>
-                <div class="resume-text">
-                    <h3>Download My Resume</h3>
-                    <p>Get a complete overview of my skills, experience, and education in a downloadable PDF.</p>
-                </div>
-                <a href="assets/resume/resume.pdf" class="btn btn-primary btn-lg" download aria-label="Download resume PDF">
-                    Download Resume ↓
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ CONTACT SECTION ============ -->
+    </details>
     <section id="contact" class="section">
-        <div class="container">
-            <div class="section-header animate-on-scroll animate-fade-up">
+        <div class="container contact-grid">
+            <div class="contact-info">
                 <span class="section-label">Contact</span>
-                <h2 class="section-title">Let's Work Together</h2>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-info animate-on-scroll animate-slide-left">
-                    <h2>Have an idea?<br>Let's build <span>something great.</span></h2>
-                    <p>I'm always open to new opportunities, collaborations, and interesting projects. Whether you have a question or just want to say hi, feel free to reach out.</p>
-
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-item-icon">✉</div>
-                            <div>
-                                <div class="contact-item-label">Email</div>
-                                <div class="contact-item-value" style="display:flex;align-items:center;gap:8px">
-                                    <span>your@email.com</span>
-                                    <button type="button" class="btn btn-ghost copy-email-btn" data-email="your@email.com" style="padding:2px 8px;font-size:11px" title="Copy email">Copy</button>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-item-icon">📍</div>
-                            <div>
-                                <div class="contact-item-label">Location</div>
-                                <div class="contact-item-value">Remote / Worldwide</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://github.com" class="social-link" aria-label="GitHub profile" target="_blank" rel="noopener">⟨/⟩</a>
-                        <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn profile" target="_blank" rel="noopener">in</a>
-                        <a href="https://x.com" class="social-link" aria-label="Twitter profile" target="_blank" rel="noopener">𝕏</a>
-                    </div>
+                <h2>Let’s work together<span class="accent">.</span></h2>
+                <p>Tell me what you’re building and where you need a hand.</p>
+                <div id="direct">
+                    <div><a id="mail" href="mailto:heneblaise21@gmail.com">heneblaise21@gmail.com</a>
+                    <button type="button" class="btn btn-ghost" id="copy">Copy email</button></div>
+                    <a id="phone" href="tel:+237650558463">+237 650 558 463</a>
+                    <a id="whatsapp" class="btn btn-outline" href="https://wa.me/237650558463" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
                 </div>
-
-                <form id="contact-form" class="contact-form animate-on-scroll animate-slide-right" novalidate>
+            </div>
+                <form id="contact-form" class="contact-form animate-on-scroll animate-slide-right" method="post">
+                    <p>Prepare a draft here, then send it from your email app.</p>
                     <div class="form-group">
                         <label for="name" class="form-label">Name</label>
-                        <input type="text" id="name" class="form-input" placeholder="Your name" required autocomplete="name">
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Full name" required autocomplete="name">
                         <span class="form-error" aria-live="polite"></span>
                     </div>
                     <div class="form-group">
                         <label for="email" class="form-label">Email</label>
-                        <input type="email" id="email" class="form-input" placeholder="your@email.com" required autocomplete="email">
+                        <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required autocomplete="email">
                         <span class="form-error" aria-live="polite"></span>
                     </div>
                     <div class="form-group">
                         <label for="subject" class="form-label">Subject</label>
-                        <input type="text" id="subject" class="form-input" placeholder="What's this about?" required>
+                        <input type="text" id="subject" name="subject" class="form-input" placeholder="What's this about?" required>
                         <span class="form-error" aria-live="polite"></span>
                     </div>
                     <div class="form-group">
                         <label for="message" class="form-label">Message</label>
-                        <textarea id="message" class="form-textarea" placeholder="Tell me about your project..." required></textarea>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project..." required></textarea>
                         <span class="form-error" aria-live="polite"></span>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-lg">Send Message ✈</button>
+                    <button type="submit" disabled class="btn btn-primary btn-lg">Open email draft ↗</button>
                     <div class="form-status" aria-live="polite"></div>
                 </form>
-            </div>
         </div>
     </section>
-
+    </main>
     <!-- ============ FOOTER ============ -->
     <footer class="footer" role="contentinfo">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="#hero" class="nav-logo" aria-label="Home">⟨<span>/</span>⟩</a>
-                    <p>Crafting fast, accessible, responsive websites with modern web standards and acoustic delight. Always learning, always building.</p>
+                    <a href="#hero" class="nav-logo" aria-label="Home">HB<span>.</span></a>
+                    <p>Built with HTML, CSS and JavaScript.</p>
                 </div>
                 <div class="footer-links">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#skills">Skills</a></li>
                         <li><a href="#work">Work</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#playground">Playground</a></li>
                         <li><a href="#services">Services</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-links">
-                    <h4>Connect</h4>
-                    <div class="footer-social">
-                        <a href="https://github.com" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">⟨/⟩</a>
-                        <a href="https://linkedin.com" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
-                        <a href="https://x.com" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">𝕏</a>
-                    </div>
-                </div>
+                <div class="profile-links" hidden></div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; <span id="current-year"></span> Your Name. Built with modern web standards &amp; accessible design.</p>
+                <p>&copy; <span id="current-year"></span> HB</p>
             </div>
         </div>
     </footer>
@@ -493,72 +393,16 @@
         <!-- Rendered dynamically by DialogManager & PlaygroundEngine -->
     </dialog>
 
-    <!-- ============ SCRIPTS ============ -->
+    <script src="js/config.js"></script>
     <script src="js/projects.js"></script>
     <script src="js/theme.js"></script>
     <script src="js/animations.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/experiments.js"></script>
+    <script src="js/dialogs.js"></script>
+    <script src="js/contact.js"></script>
     <script src="js/main.js"></script>
-
-    <!-- Skills Data & Filter Handler -->
-    <script>
-        const skills = [
-            { name: "HTML5 / Semantic APIs", category: "frontend", level: 98, icon: "⟨⟩" },
-            { name: "Modern CSS / Tokens", category: "frontend", level: 94, icon: "✦" },
-            { name: "JavaScript (ESNext)", category: "frontend", level: 92, icon: "JS" },
-            { name: "TypeScript", category: "frontend", level: 88, icon: "TS" },
-            { name: "React / Component Arch", category: "frontend", level: 90, icon: "⚛" },
-            { name: "REST & GraphQL APIs", category: "frontend", level: 88, icon: "⚡" },
-            { name: "HTML5 Canvas", category: "frontend", level: 86, icon: "▦" },
-            { name: "Git / CI/CD", category: "tools", level: 88, icon: "⎇" },
-            { name: "Accessibility (WCAG)", category: "other", level: 92, icon: "♿" },
-            { name: "Web Performance (CWV)", category: "other", level: 94, icon: "⚡" },
-            { name: "Figma UI / Design Tokens", category: "design", level: 84, icon: "◈" },
-            { name: "Responsive & Container Queries", category: "frontend", level: 96, icon: "📱" }
-        ];
-
-        function renderSkills(filter = 'all') {
-            const grid = document.getElementById('skills-grid');
-            if (!grid) return;
-
-            const filtered = filter === 'all' ? skills : skills.filter(s => s.category === filter);
-
-            grid.innerHTML = filtered.map(skill => `
-                <div class="skill-card animate-on-scroll animate-fade-up">
-                    <div class="skill-icon">${skill.icon}</div>
-                    <div class="skill-info">
-                        <div class="skill-name">${skill.name}</div>
-                        <div class="skill-category">${skill.category.charAt(0).toUpperCase() + skill.category.slice(1)}</div>
-                        <div class="skill-level">
-                            <div class="skill-level-bar" style="width: 0%" data-width="${skill.level}%"></div>
-                        </div>
-                    </div>
-                </div>
-            `).join('');
-
-            requestAnimationFrame(() => {
-                grid.querySelectorAll('.skill-level-bar').forEach(bar => {
-                    bar.style.width = bar.dataset.width;
-                });
-            });
-
-            AnimationManager.init();
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            renderSkills();
-
-            document.querySelectorAll('#skills .skills-filters .filter-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    document.querySelectorAll('#skills .skills-filters .filter-btn').forEach(b => {
-                        b.classList.remove('active');
-                        b.setAttribute('aria-selected', 'false');
-                    });
-                    btn.classList.add('active');
-                    btn.setAttribute('aria-selected', 'true');
-                    renderSkills(btn.dataset.filter);
-                });
-            });
-        });
-    </script>
 </body>
 </html>
+
